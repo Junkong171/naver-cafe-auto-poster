@@ -106,7 +106,7 @@ py cafe_poster.py unschedule  # 자동 게시 해제
 | `config.json` | 실제 설정 (Client Secret 포함) | **X** |
 | `tokens.json` | 네이버 로그인 토큰 | **X** |
 | `.github/workflows/post.yml` | GitHub Actions 예약 실행 | O |
-| `post.txt`, `images/thumb_a.png`·`thumb_b.png`·`logo_center.png` | 실제 홍보글과 대표사진 (GitHub 서버 게시용, 카페에 공개되는 내용) | O |
+| `post.txt`, `images/thumb_a.png`·`thumb_b.png`·`thumb_c.png`·`logo_center.png` | 실제 홍보글과 대표사진 (GitHub 서버 게시용, 카페에 공개되는 내용) | O |
 | `images/`의 나머지 | 클랜 이미지 | X |
 | `state.json`, `log.txt` | 마지막 게시 시각, 실행 기록 | X |
 

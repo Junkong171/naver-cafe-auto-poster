@@ -17,6 +17,7 @@ __pycache__/
 images/*
 !images/thumb_a.png
 !images/thumb_b.png
+!images/thumb_c.png
 !images/logo_center.png
 
 # 개인 메모
