@@ -1,6 +1,6 @@
 # F-002: PC가 꺼져 있어도 게시 (GitHub Actions)
 
-- 상태: 승인됨
+- 상태: 구현됨 (2026-11-27 확인: GitHub 직접 게시 11/25·11/26 21시, PC 보충과 겹침 없음)
 - 작성일: 2026-11-22
 - 관련 파일: `cafe_poster.py`, `.github/workflows/post.yml`(새 파일), `README.md`, `config.example.json`
 

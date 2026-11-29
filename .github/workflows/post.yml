@@ -66,7 +66,8 @@ jobs:
               "menuid": os.environ["CAFE_MENUID"],
               "post_times": ["12:00", "21:00"],
               "attach_images": ["logo_center.png"],
-              "thumbnail_rotation": ["thumb_a.png", "thumb_b.png"],
+              # A 포스터 문구 2종 번갈아: thumb_a "클랜원 모집", thumb_c "클랜원 모집 중!" (11/30부터 B 제외)
+              "thumbnail_rotation": ["thumb_a.png", "thumb_c.png"],
               # 서버에는 state.json이 없으므로 게시판을 못 읽으면 올리지 않음 (중복 방지)
               "require_board_check": True,
               # 정시 + 80분이 지나면 GitHub은 올리지 않음. PC는 정시 + 90분부터 보충 (backup_delay_minutes)
