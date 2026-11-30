@@ -8,11 +8,11 @@
 
 이 3줄은 일이 끝날 때마다 갱신한다. 자세한 기록과 할 일은 `작업기록.md`.
 
-LRZ 클랜 모집 홍보글을 매일 12:00 / 21:00에 네이버 카페(롤카페 클랜 홍보 게시판)에 자동으로 올리는 Python 프로그램. 포트폴리오 프로젝트이기도 하다.
+LRZ 클랜 모집 홍보글을 매일 20:00에 하루 1번(11/30까지는 12:00 / 21:00) 네이버 카페(롤카페 클랜 홍보 게시판)에 자동으로 올리는 Python 프로그램. 포트폴리오 프로젝트이기도 하다.
 
 - Python 표준 라이브러리만 사용 (`pip install` 없음), PC는 Windows(`msvcrt`, 작업 스케줄러), GitHub Actions(Linux, `.github/workflows/post.yml`)에서도 실행
 - 네이버 공식 카페 Open API만 사용 (브라우저 매크로 없음). OAuth 로그인 토큰은 `tokens.json`
-- **지금 실제로 돌아가고 있다.** Windows 작업 스케줄러(`NaverCafeAutoPost`, `NaverCafeAutoPostWake`)가 12:00 / 21:00과 1시간마다 `cafe_poster.py run`을 실행한다.
+- **지금 실제로 돌아가고 있다.** Windows 작업 스케줄러(`NaverCafeAutoPost`, `NaverCafeAutoPostWake`)가 post_times(20:00)와 1시간마다 `cafe_poster.py run`을 실행한다.
 - GitHub 공개 저장소: `Junkong171/naver-cafe-auto-poster`
 - 현재 상태와 결정 기록은 `작업기록.md`(git 제외)를 먼저 읽는다.
 
